@@ -217,15 +217,3 @@ export default function App() {
     </SafeAreaProvider>
   );
 };
-const styles = StyleSheet.create({
-  loadingContainer: {
-    flex: 1,
-    backgroundColor: '#000000',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  mainContainer: {
-    flex: 1,
-    backgroundColor: '#000000',
-  },
-});
